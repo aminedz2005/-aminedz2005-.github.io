@@ -4,211 +4,199 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hi! WRLD, studio créatif à Lyon</title>
-<meta name="claude:search" content="Portfolio website for a creative studio that designs websites and campaigns for salons, beauty brands and hotels. Visitors browse three concept projects with phone and poster mock-ups, read about services and method, and find a contact section. Bold graphic look with ultramarine blue, oversized wide type and full-width colour blocks, in French.">
+<meta name="claude:search" content="Portfolio website for a Lyon creative studio that designs websites and campaigns for salons, beauty brands and hotels. Visitors scroll through a cinematic dark page with live generative scenes, open three concept projects, expand services and find contact details. Black background, huge light grotesque type, floating menu bar and film grain, in French.">
 <meta name="description" content="Hi! WRLD conçoit des sites web et des campagnes complètes pour les salons, les marques de beauté et les hôtels, à Lyon et pour le marché français.">
-<meta name="theme-color" content="#2d2dff">
-<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#000000">
+<link rel="preload" href="fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/hiwrld.css">
 </head>
 <body>
 <a class="saut" href="#contenu">Aller au contenu</a>
 
-<header class="entete">
-  <a class="logo" href="./" aria-label="Hi! WRLD, accueil"><span class="logo-bulle">Hi!</span>WRLD</a>
-  <nav class="nav" aria-label="Navigation principale">
-    <a href="#projets">Projets</a>
-    <a href="#studio">Studio</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<header class="barre">
+  <div class="pilule">
+    <a class="logo" href="./" aria-label="Hi! WRLD, accueil"><span class="logo-bulle">Hi!</span>WRLD</a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">Menu <span class="menu-points" aria-hidden="true"><i></i><i></i></span></button>
+  </div>
+  <p class="heure" aria-live="off">Lyon, <span data-heure>--</span></p>
 </header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu-haut"><button class="menu-bouton menu-fermer" type="button">Fermer</button></div>
+  <nav aria-label="Navigation principale">
+    <ul class="menu-liens">
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#savoir-faire">Savoir-faire</a></li>
+      <li><a href="#methode">Méthode</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="menu-pied"><span>Studio créatif, Lyon</span><a href="mailto:bonjour@hiwrld.fr">bonjour@hiwrld.fr</a></div>
+</div>
 
 <main id="contenu">
 
   <section class="heros" aria-labelledby="heros-titre">
-    <h1 id="heros-titre" class="visuellement-cache">Hi! WRLD, studio créatif à Lyon</h1>
-    <p class="heros-hi" aria-hidden="true">Hi!</p>
-    <div class="heros-corps">
-      <div>
-        <p class="heros-phrase">Sites web et campagnes pour les salons, la beauté et les hôtels.</p>
-      </div>
-      <div>
-        <p class="heros-detail">Studio créatif basé à Lyon. On conçoit l’identité, le site et la campagne de lancement d’une même main, pour que votre maison parle d’une seule voix, en français d’abord.</p>
-      </div>
-      <div class="actions">
-        <a class="bouton bouton-plein" href="#projets">Voir les projets</a>
-        <a class="bouton bouton-vide" href="#contact">Écrire au studio</a>
+    <div class="heros-colle">
+      <h1 class="heros-titre" id="heros-titre">Des sites et des campagnes qui donnent envie de pousser la porte.</h1>
+      <div class="heros-cadre scene" data-scene="chrome" aria-hidden="true"></div>
+      <div class="heros-legende">
+        <p>Studio créatif à Lyon, pour les salons, la beauté et l’hôtellerie.</p>
+        <span>Défilez pour voir les projets</span>
       </div>
     </div>
   </section>
 
-  <section class="section projets" id="projets" aria-labelledby="projets-titre">
-    <div class="section-interieur projets-intro">
-      <h2 class="titre-section" id="projets-titre">Trois projets concept</h2>
-      <p class="chapo">Des marques imaginées par le studio pour montrer notre manière de penser un salon, un hôtel ou un lancement produit. Ouvrez-les : chaque projet détaille le site, la campagne et ce qu’on livrerait.</p>
+  <section class="manifeste" aria-label="Le studio">
+    <p class="manifeste-phrase">Une maison de beauté ou un hôtel se choisit en quelques secondes, souvent sur un téléphone. On fait en sorte que ces secondes comptent.</p>
+    <div class="manifeste-detail">
+      <p>Hi! WRLD réunit dans un même studio ce que l’on confie d’habitude à trois prestataires : l’identité, le site et la campagne.</p>
+      <p>Une seule équipe, une seule idée, déclinée du fil Instagram à l’affiche, en français d’abord, pour le marché français.</p>
     </div>
-
-    <ul class="liste-projets">
-      <li>
-        <a class="dalle dalle-nacre" href="projets/atelier-nacre.html">
-          <div class="dalle-texte">
-            <span class="concept">Projet concept</span>
-            <p class="dalle-type">Salon de coiffure haut de gamme, Presqu’île</p>
-            <h3 class="dalle-nom">Atelier Nacre</h3>
-            <p class="dalle-resume">Un salon où la coupe se réserve comme un rendez-vous de couture. Site de réservation, identité et campagne d’ouverture.</p>
-            <span class="dalle-lien">Explorer le projet</span>
-          </div>
-          <div class="maquettes" aria-hidden="true">
-            <div class="telephone" style="--m-fond: var(--nacre-rose); --m-encre: var(--nacre-fond); --m-accent: var(--nacre-fond); --m-cadre: #1d0820;">
-              <div class="ecran">
-                <div class="ecran-barre"><span>Atelier Nacre</span><span class="ecran-burger"></span></div>
-                <div class="ecran-titre" style="--m-largeur: 70%;">Prendre le temps.</div>
-                <div class="ecran-ligne"></div>
-                <div class="ecran-ligne courte"></div>
-                <div class="ecran-bouton">Réserver</div>
-              </div>
-            </div>
-            <div class="affiche incline" style="--a-fond: var(--nacre-or); --a-encre: var(--nacre-fond); --a-largeur: 70%;">
-              <span>Atelier Nacre</span>
-              <span class="affiche-titre">Ici, on prend le temps.</span>
-              <span>Presqu’île, Lyon 2e</span>
-            </div>
-          </div>
-        </a>
-      </li>
-      <li>
-        <a class="dalle dalle-bobine" href="projets/la-bobine.html">
-          <div class="dalle-texte">
-            <span class="concept">Projet concept</span>
-            <p class="dalle-type">Hôtel boutique de 18 chambres, Croix-Rousse</p>
-            <h3 class="dalle-nom">La Bobine</h3>
-            <p class="dalle-resume">Un hôtel installé dans un ancien atelier de canuts. Site pensé pour la réservation directe et campagne autour de l’histoire de la soie.</p>
-            <span class="dalle-lien">Explorer le projet</span>
-          </div>
-          <div class="maquettes" aria-hidden="true">
-            <div class="affiche" style="--a-fond: var(--bobine-vert); --a-encre: var(--bobine-soie); --a-largeur: 125%;">
-              <span>La Bobine, hôtel</span>
-              <span class="affiche-titre">Dormir là où Lyon tissait.</span>
-              <span>Croix-Rousse</span>
-            </div>
-            <div class="telephone" style="--m-fond: var(--bobine-soie); --m-encre: var(--bobine-vert); --m-accent: var(--bobine-vert); --m-cadre: #0b231d;">
-              <div class="ecran">
-                <div class="ecran-barre"><span>La Bobine</span><span class="ecran-burger"></span></div>
-                <div class="ecran-visuel" style="background: var(--bobine-ocre);"></div>
-                <div class="ecran-titre" style="--m-largeur: 125%; font-size: 1.1rem;">Chambre Jacquard</div>
-                <div class="ecran-ligne courte"></div>
-                <div class="ecran-bouton">Voir les dates</div>
-              </div>
-            </div>
-          </div>
-        </a>
-      </li>
-      <li>
-        <a class="dalle dalle-brume" href="projets/brume.html">
-          <div class="dalle-texte">
-            <span class="concept">Projet concept</span>
-            <p class="dalle-type">Marque de soin visage qui arrive en France</p>
-            <h3 class="dalle-nom">Brume</h3>
-            <p class="dalle-resume">Trois produits, un rituel court. E-shop, adaptation de la marque au marché français et campagne de lancement.</p>
-            <span class="dalle-lien">Explorer le projet</span>
-          </div>
-          <div class="maquettes" aria-hidden="true">
-            <div class="telephone" style="--m-fond: #ffffff; --m-encre: var(--brume-encre); --m-accent: var(--brume-encre); --m-cadre: var(--brume-encre);">
-              <div class="ecran">
-                <div class="ecran-barre"><span>brume</span><span class="ecran-burger"></span></div>
-                <div class="ecran-visuel" style="background: var(--brume-argile); border-radius: 50% 50% 0.6rem 0.6rem;"></div>
-                <div class="ecran-titre" style="font-size: 1.05rem;">Le rituel en trois gestes</div>
-                <div class="ecran-bouton">Découvrir</div>
-              </div>
-            </div>
-            <div class="affiche incline" style="--a-fond: var(--brume-encre); --a-encre: var(--brume-ciel);">
-              <span>brume</span>
-              <span class="affiche-titre">Moins de produits. Plus de peau.</span>
-              <span>Bientôt en France</span>
-            </div>
-          </div>
-        </a>
-      </li>
-    </ul>
   </section>
 
-  <section class="section" id="studio" aria-labelledby="studio-titre">
-    <div class="section-interieur">
-      <h2 class="titre-section" id="studio-titre">Ce qu’on fait</h2>
-      <p class="chapo">Deux métiers, souvent réunis. Pour un salon, une marque de soin ou un hôtel, le site et la campagne racontent la même chose : autant les concevoir ensemble.</p>
-      <div class="offres">
-        <article class="offre">
-          <h3>Sites web</h3>
+  <section class="projets" id="projets" aria-labelledby="projets-titre">
+    <div class="projets-entete">
+      <h2 id="projets-titre">Projets concept</h2>
+      <span>Trois marques imaginées par le studio</span>
+    </div>
+
+    <a class="carte" href="projets/atelier-nacre.html">
+      <h3 class="carte-nom">Atelier Nacre</h3>
+      <div class="carte-scene scene" data-scene="nacre"><span class="concept">Projet concept</span></div>
+      <div class="carte-infos">
+        <p class="carte-ligne"><strong>Salon de coiffure haut de gamme</strong><span>Presqu’île, Lyon 2e</span></p>
+        <p class="carte-resume">Un salon où la coupe se réserve comme un rendez-vous de couture.</p>
+        <div class="carte-pied">
+          <ul class="etiquettes"><li>Identité</li><li>Site</li><li>Campagne</li></ul>
+          <span class="voir">Ouvrir le projet</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="carte" href="projets/la-bobine.html">
+      <h3 class="carte-nom">La Bobine</h3>
+      <div class="carte-scene scene" data-scene="bobine"><span class="concept">Projet concept</span></div>
+      <div class="carte-infos">
+        <p class="carte-ligne"><strong>Hôtel boutique, 18 chambres</strong><span>Croix-Rousse, Lyon 4e</span></p>
+        <p class="carte-resume">Dormir dans un ancien atelier de canuts, et le réserver en direct.</p>
+        <div class="carte-pied">
+          <ul class="etiquettes"><li>Site</li><li>Réservation</li><li>Campagne</li></ul>
+          <span class="voir">Ouvrir le projet</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="carte" href="projets/brume.html">
+      <h3 class="carte-nom">Brume</h3>
+      <div class="carte-scene scene" data-scene="brume"><span class="concept">Projet concept</span></div>
+      <div class="carte-infos">
+        <p class="carte-ligne"><strong>Marque de soin visage</strong><span>Lancement en France</span></p>
+        <p class="carte-resume">Trois produits, un rituel court, et une marque réécrite pour celles qui lisent les étiquettes.</p>
+        <div class="carte-pied">
+          <ul class="etiquettes"><li>Adaptation</li><li>E-shop</li><li>Lancement</li></ul>
+          <span class="voir">Ouvrir le projet</span>
+        </div>
+      </div>
+    </a>
+  </section>
+
+  <section class="section" id="savoir-faire" aria-labelledby="sf-titre">
+    <h2 class="section-titre" id="sf-titre">Ce qu’on fait pour vous</h2>
+    <div class="offres">
+      <details class="offre" open>
+        <summary>Sites web <span class="plus" aria-hidden="true"></span></summary>
+        <div class="offre-corps">
           <p>Des sites rapides, pensés d’abord pour le téléphone, qui mènent à une action claire : réserver un créneau, une chambre, ou commander.</p>
-          <ul>
-            <li>Direction artistique et maquettes</li>
-            <li>Développement et mise en ligne</li>
-            <li>Réservation et e-shop intégrés</li>
-            <li>Rédaction en français, version anglaise si besoin</li>
-            <li>Référencement local, fiche Google</li>
-          </ul>
-        </article>
-        <article class="offre">
-          <h3>Campagnes complètes</h3>
-          <p>Du concept à la dernière déclinaison : une idée forte, puis tous les formats dont votre lancement ou votre saison a besoin.</p>
-          <ul>
-            <li>Concept et ligne éditoriale</li>
-            <li>Identité visuelle et charte</li>
-            <li>Direction de shooting photo et vidéo</li>
-            <li>Réseaux sociaux, affichage, imprimés</li>
-            <li>Newsletter et emailing</li>
-          </ul>
-        </article>
+          <ul><li>Direction artistique</li><li>Développement</li><li>Réservation en ligne</li><li>E-shop</li><li>Version anglaise</li><li>Référencement local</li></ul>
+        </div>
+      </details>
+      <details class="offre">
+        <summary>Campagnes <span class="plus" aria-hidden="true"></span></summary>
+        <div class="offre-corps">
+          <p>Une idée forte, puis tous les formats dont votre ouverture, votre lancement ou votre saison a besoin.</p>
+          <ul><li>Concept</li><li>Réseaux sociaux</li><li>Affichage</li><li>Imprimés</li><li>Newsletter</li></ul>
+        </div>
+      </details>
+      <details class="offre">
+        <summary>Identité <span class="plus" aria-hidden="true"></span></summary>
+        <div class="offre-corps">
+          <p>Un nom qui se prononce bien, un logo qui tient sur une vitrine comme sur une icône, et une voix pour écrire au quotidien.</p>
+          <ul><li>Logo</li><li>Palette et typographies</li><li>Ton de voix</li><li>Signalétique</li></ul>
+        </div>
+      </details>
+      <details class="offre">
+        <summary>Images <span class="plus" aria-hidden="true"></span></summary>
+        <div class="offre-corps">
+          <p>On dirige les shootings photo et vidéo chez vous, pour montrer vos lieux, vos gestes et vos produits tels qu’ils sont.</p>
+          <ul><li>Direction de shooting</li><li>Vidéo courte</li><li>Banque d’images maison</li></ul>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="section" id="methode" aria-labelledby="methode-titre">
+    <h2 class="section-titre" id="methode-titre">Comment on travaille</h2>
+    <ol class="etapes">
+      <li class="etape"><h3>Écouter</h3><p>Une visite chez vous, au salon ou à l’hôtel. On regarde vos clients, vos prix, votre quartier.</p></li>
+      <li class="etape"><h3>Trouver l’idée</h3><p>Une direction, une phrase, une palette. Vous validez une seule piste, bien défendue.</p></li>
+      <li class="etape"><h3>Produire</h3><p>Site, visuels, textes et shooting avancent ensemble, avec des points réguliers.</p></li>
+      <li class="etape"><h3>Lancer</h3><p>Mise en ligne, calendrier de publication, et les outils pour que votre équipe prenne le relais.</p></li>
+    </ol>
+  </section>
+
+  <section class="section" aria-labelledby="note-titre">
+    <div class="note">
+      <h2 id="note-titre">À propos de ces projets</h2>
+      <p>Atelier Nacre, La Bobine et Brume sont des marques fictives, imaginées par le studio. Les noms, lieux et visuels sont inventés pour l’exercice, et les images animées sont générées en code. Il n’y a pas de client derrière, donc ni témoignage ni chiffre de résultat : on préfère vous montrer une façon de réfléchir plutôt que des promesses.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-titre">
+    <div class="scene" data-scene="chrome" aria-hidden="true"></div>
+    <div class="contact-corps">
+      <h2 id="contact-titre">Parlons de votre maison.</h2>
+      <div class="contact-ligne">
+        <a class="contact-mail" href="mailto:bonjour@hiwrld.fr">bonjour@hiwrld.fr</a>
+        <p>Un salon à ouvrir, un hôtel à repositionner, une marque à lancer en France ? Écrivez-nous quelques lignes. Rendez-vous à Lyon ou en visio.</p>
       </div>
-    </div>
-  </section>
-
-  <section class="section methode" aria-labelledby="methode-titre">
-    <div class="section-interieur">
-      <h2 class="titre-section" id="methode-titre">Comment on travaille</h2>
-      <ol class="etapes">
-        <li class="etape">
-          <h3>Écouter</h3>
-          <p>Une visite chez vous, au salon ou à l’hôtel. On regarde vos clients, vos prix, votre quartier.</p>
-        </li>
-        <li class="etape">
-          <h3>Trouver l’idée</h3>
-          <p>Une direction, une phrase, une palette. Vous validez une seule piste, bien défendue.</p>
-        </li>
-        <li class="etape">
-          <h3>Produire</h3>
-          <p>Site, visuels, textes et shooting avancent ensemble, avec des points réguliers.</p>
-        </li>
-        <li class="etape">
-          <h3>Lancer</h3>
-          <p>Mise en ligne, calendrier de publication, et les outils pour que votre équipe prenne le relais.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="transparence-titre">
-    <div class="section-interieur">
-      <div class="transparence">
-        <h2 id="transparence-titre">À propos de ces projets</h2>
-        <p>Atelier Nacre, La Bobine et Brume sont des marques fictives, imaginées par le studio. Les noms, adresses et visuels sont inventés pour l’exercice. Il n’y a pas de client derrière, et donc pas de témoignage ni de chiffre de résultat : on préfère vous montrer une façon de réfléchir plutôt que des promesses.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section contact" id="contact" aria-labelledby="contact-titre">
-    <div class="section-interieur">
-      <h2 id="contact-titre" class="contact-salut">Salut.</h2>
-      <p class="contact-texte">Un salon à ouvrir, un hôtel à repositionner, une marque à lancer en France ? Racontez-nous votre projet en quelques lignes.</p>
-      <a class="contact-mail" href="mailto:bonjour@hiwrld.fr">bonjour@hiwrld.fr</a>
-      <p class="contact-infos">Studio basé à Lyon. Rendez-vous sur place ou en visio.</p>
     </div>
   </section>
 
 </main>
 
 <footer class="pied">
-  <p>Hi! WRLD, studio créatif, Lyon</p>
-  <p>Les projets présentés sont des concepts.</p>
+  <div class="pied-colonnes">
+    <p class="pied-signature">Hi! WRLD, studio créatif à Lyon.</p>
+    <div>
+      <h2>Projets concept</h2>
+      <ul>
+        <li><a href="projets/atelier-nacre.html">Atelier Nacre</a></li>
+        <li><a href="projets/la-bobine.html">La Bobine</a></li>
+        <li><a href="projets/brume.html">Brume</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Studio</h2>
+      <ul>
+        <li><a href="#savoir-faire">Savoir-faire</a></li>
+        <li><a href="#methode">Méthode</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="mailto:bonjour@hiwrld.fr">bonjour@hiwrld.fr</a></li>
+        <li>Lyon, <span data-heure>--</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="pied-bas">
+    <p>© 2026 Hi! WRLD</p>
+    <p>Les projets présentés sont des concepts.</p>
+  </div>
 </footer>
+
+<script src="js/site.js"></script>
 </body>
 </html>

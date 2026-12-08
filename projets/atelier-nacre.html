@@ -5,63 +5,83 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atelier Nacre, projet concept | Hi! WRLD</title>
 <meta name="description" content="Projet concept de Hi! WRLD : site de réservation, identité et campagne d’ouverture pour un salon de coiffure haut de gamme fictif à Lyon.">
-<meta name="theme-color" content="#3b1240">
-<link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#000000">
+<link rel="preload" href="../fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../css/hiwrld.css">
 </head>
-<body class="projet projet-nacre">
+<body>
 <a class="saut" href="#contenu">Aller au contenu</a>
 
-<header class="entete">
-  <a class="logo" href="../" aria-label="Hi! WRLD, accueil"><span class="logo-bulle">Hi!</span>WRLD</a>
-  <nav class="nav" aria-label="Navigation principale">
-    <a href="../#projets" aria-current="page">Projets</a>
-    <a href="../#studio">Studio</a>
-    <a href="../#contact">Contact</a>
-  </nav>
+<header class="barre">
+  <div class="pilule">
+    <a class="logo" href="../" aria-label="Hi! WRLD, accueil"><span class="logo-bulle">Hi!</span>WRLD</a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">Menu <span class="menu-points" aria-hidden="true"><i></i><i></i></span></button>
+  </div>
+  <p class="heure" aria-live="off">Lyon, <span data-heure>--</span></p>
 </header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu-haut"><button class="menu-bouton menu-fermer" type="button">Fermer</button></div>
+  <nav aria-label="Navigation principale">
+    <ul class="menu-liens">
+      <li><a href="../">Accueil</a></li>
+      <li><a href="atelier-nacre.html">Atelier Nacre</a></li>
+      <li><a href="la-bobine.html">La Bobine</a></li>
+      <li><a href="brume.html">Brume</a></li>
+      <li><a href="../#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="menu-pied"><span>Studio créatif, Lyon</span><a href="mailto:bonjour@hiwrld.fr">bonjour@hiwrld.fr</a></div>
+</div>
 
 <main id="contenu">
   <section class="p-heros" aria-labelledby="p-titre">
-    <div class="p-heros-interieur">
-      <p class="fil"><a href="../#projets">Tous les projets</a></p>
+    <div class="scene" data-scene="nacre" aria-hidden="true"></div>
+    <div class="p-heros-corps">
       <span class="concept">Projet concept</span>
       <h1 class="p-titre" id="p-titre">Atelier Nacre</h1>
       <p class="p-accroche">Un salon de coiffure où l’on réserve sa coupe comme un rendez-vous de couture.</p>
-      <p class="avertissement"><strong>Marque fictive.</strong> Atelier Nacre n’existe pas : c’est un exercice du studio. Le lieu, l’équipe et les visuels sont imaginés, et aucun résultat n’est annoncé.</p>
-      <dl class="fiche">
+    </div>
+  </section>
+
+  <dl class="fiche">
         <div><dt>Type</dt><dd>Salon de coiffure haut de gamme</dd></div>
         <div><dt>Lieu imaginé</dt><dd>Presqu’île, Lyon 2e</dd></div>
         <div><dt>Périmètre</dt><dd>Identité, site, campagne d’ouverture</dd></div>
         <div><dt>Clientèle visée</dt><dd>Habituées des salons premium, 30 à 60 ans</dd></div>
-      </dl>
-    </div>
-  </section>
+  </dl>
 
-  <section class="bloc" aria-labelledby="depart">
+  <div class="avertissement">
+    <p><strong>Marque fictive.</strong> Atelier Nacre n’existe pas : c’est un exercice du studio. Le lieu, l’équipe et les visuels sont imaginés, les images animées sont générées en code, et aucun résultat n’est annoncé.</p>
+  </div>
+
+  <section class="recit" aria-labelledby="depart">
     <h2 id="depart">Le point de départ</h2>
-    <div class="bloc-texte">
+    <div class="recit-texte">
       <p>Le scénario : une coiffeuse expérimentée ouvre son propre salon de six fauteuils. Elle vise une clientèle qui paie pour un vrai diagnostic, une coupe sur mesure et du temps, pas pour un passage rapide.</p>
       <p>Le défi d’un salon haut de gamme en ligne, c’est d’afficher des prix élevés sans paraître froid, et de rendre la réservation aussi simple que chez une grande enseigne.</p>
     </div>
   </section>
 
-  <section class="bloc" aria-labelledby="idee">
+  <section class="recit" aria-labelledby="idee">
     <h2 id="idee">L’idée</h2>
-    <div class="bloc-texte">
+    <div class="recit-texte">
       <p>« Ici, on prend le temps. » Toute la marque s’organise autour du rendez-vous : un premier échange de quinze minutes inclus, une durée affichée pour chaque prestation, et des visuels où l’on voit les mains travailler plutôt que des visages retouchés.</p>
       <p>La palette aubergine et nacre évoque l’intérieur du salon, sombre et doux. La typographie étroite et haute rappelle les étiquettes de flacons.</p>
     </div>
   </section>
 
-  <section class="bloc bloc-large" aria-labelledby="site">
-    <h2 id="site">Le site</h2>
-    <div class="bloc-texte">
+  <section aria-labelledby="site">
+    <div class="recit">
+      <h2 id="site">Le site</h2>
+      <div class="recit-texte">
       <p>Une carte des prestations lisible, avec des prix « à partir de » et la durée de chaque soin. La réservation se fait en trois écrans : prestation, coiffeuse, créneau. Chaque membre de l’équipe a sa page, avec ses spécialités.</p>
+      </div>
     </div>
     <figure style="margin:0">
-      <div class="scene">
-        <div class="maquettes" aria-hidden="true">
+      <div class="plateau">
+        <div class="scene" data-scene="nacre" aria-hidden="true"></div>
+        <div class="plateau-contenu" aria-hidden="true">
           <div class="telephone" style="--m-fond: var(--nacre-rose); --m-encre: var(--nacre-fond); --m-accent: var(--nacre-fond); --m-cadre: #1d0820;">
             <div class="ecran">
               <div class="ecran-barre"><span>Atelier Nacre</span><span class="ecran-burger"></span></div>
@@ -100,20 +120,23 @@
     </figure>
   </section>
 
-  <section class="bloc bloc-large" aria-labelledby="campagne">
-    <h2 id="campagne">La campagne</h2>
-    <div class="bloc-texte">
+  <section aria-labelledby="campagne">
+    <div class="recit">
+      <h2 id="campagne">La campagne</h2>
+      <div class="recit-texte">
       <p>Une campagne d’ouverture en trois temps : une série Instagram qui montre le salon avant l’ouverture, des affiches pour les commerces voisins de la Presqu’île, et une carte de bienvenue remise après le premier rendez-vous.</p>
+      </div>
     </div>
     <figure style="margin:0">
-      <div class="scene">
-        <div class="maquettes" aria-hidden="true">
+      <div class="plateau">
+        <div class="scene" data-scene="nacre" aria-hidden="true"></div>
+        <div class="plateau-contenu" aria-hidden="true">
           <div class="affiche" style="--a-fond: var(--nacre-or); --a-encre: var(--nacre-fond); --a-largeur: 70%;">
             <span>Atelier Nacre</span>
             <span class="affiche-titre">Ici, on prend le temps.</span>
             <span>Ouverture au printemps</span>
           </div>
-          <div class="affiche incline" style="--a-fond: var(--nacre-rose); --a-encre: var(--nacre-fond); --a-largeur: 70%;">
+          <div class="affiche" style="--a-fond: var(--nacre-rose); --a-encre: var(--nacre-fond); --a-largeur: 70%;">
             <span>Atelier Nacre</span>
             <span class="affiche-titre">Quinze minutes pour vous écouter. Offertes.</span>
             <span>Presqu’île, Lyon 2e</span>
@@ -129,7 +152,7 @@
     </figure>
   </section>
 
-  <section class="bloc" aria-labelledby="livrables">
+  <section class="recit" aria-labelledby="livrables">
     <h2 id="livrables">Ce qu’on livrerait</h2>
     <ul class="livrables">
       <li><strong>Identité</strong><span>Logo, palette, typographies, carte de visite, signalétique de vitrine.</span></li>
@@ -140,14 +163,21 @@
   </section>
 
   <a class="suivant" href="la-bobine.html">
-    <span>Projet concept suivant</span>
-    <strong>La Bobine</strong>
+    <div class="scene" data-scene="bobine" aria-hidden="true"></div>
+    <div class="suivant-corps">
+      <span>Projet concept suivant</span>
+      <strong>La Bobine</strong>
+    </div>
   </a>
 </main>
 
 <footer class="pied">
-  <p>Hi! WRLD, studio créatif, Lyon</p>
-  <p><a href="../#contact">Écrire au studio</a></p>
+  <div class="pied-bas">
+    <p>© 2026 Hi! WRLD, studio créatif à Lyon</p>
+    <p><a href="../#contact">Écrire au studio</a></p>
+  </div>
 </footer>
+
+<script src="../js/site.js"></script>
 </body>
 </html>
