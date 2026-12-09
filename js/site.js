@@ -1,4 +1,4 @@
-/* Hi! WRLD — scènes génératives, défilement, menu, heure de Lyon. */
+/* Hi! WRLD — scènes génératives, défilement, menu, heure de Marseille. */
 {
   const calme = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -221,7 +221,7 @@ void main(){
     });
   }
 
-  /* ---------- Heure de Lyon ---------- */
+  /* ---------- Heure de Marseille ---------- */
 
   const heures = document.querySelectorAll("[data-heure]");
   if (heures.length) {
