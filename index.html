@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hi! WRLD — Studio créatif à Lyon</title>
-<meta name="claude:search" content="Portfolio website for a Lyon creative studio that designs websites and campaigns for salons, beauty brands and hotels. Visitors scroll through a cinematic dark page with live generative scenes, open three concept projects, expand services and find contact details. Black background, huge light grotesque type, floating menu bar and film grain, in French.">
+<meta name="claude:search" content="Portfolio website for a Lyon creative studio that designs websites and campaigns for salons, beauty brands and hotels. Visitors scroll through a cinematic dark page with live generative scenes, compare three service packages, expand services and find contact details. Black background, huge light grotesque type, floating menu bar and film grain, in French.">
 <meta name="description" content="Studio créatif à Lyon : sites web, identité et campagnes pour salons, instituts, marques de soin et hôtels indépendants.">
 <meta name="theme-color" content="#000000">
 <link rel="preload" href="fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin>
@@ -25,7 +25,7 @@
   <div class="menu-haut"><button class="menu-bouton menu-fermer" type="button">Fermer</button></div>
   <nav aria-label="Navigation principale">
     <ul class="menu-liens">
-      <li><a href="#projets">Projets</a></li>
+      <li><a href="#offres">Offres</a></li>
       <li><a href="#savoir-faire">Savoir-faire</a></li>
       <li><a href="#methode">Méthode</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -42,7 +42,7 @@
       <div class="heros-cadre scene" data-scene="chrome" aria-hidden="true"></div>
       <div class="heros-legende">
         <p>Studio créatif à Lyon, pour les salons, instituts, marques de soin et hôtels indépendants.</p>
-        <span>Défilez pour voir les projets</span>
+        <span>Défilez pour découvrir nos offres</span>
       </div>
     </div>
   </section>
@@ -55,50 +55,75 @@
     </div>
   </section>
 
-  <section class="projets" id="projets" aria-labelledby="projets-titre">
-    <div class="projets-entete">
-      <h2 id="projets-titre">Projets concept</h2>
-      <span>Trois marques imaginées par le studio</span>
+  <section class="section forfaits-section" id="offres" aria-labelledby="offres-titre">
+    <h2 class="section-titre" id="offres-titre">Trois offres pour commencer</h2>
+    <p class="forfaits-intro">Chaque offre se termine par un vrai lancement. Le tarif dépend de votre lieu et de vos besoins : on le fixe ensemble après un premier rendez-vous.</p>
+    <div class="forfaits">
+    <article class="forfait">
+      <div class="forfait-scene scene" data-scene="nacre">
+        
+        <h3 class="forfait-nom">Essentiel</h3>
+      </div>
+      <div class="forfait-corps">
+        <p class="forfait-accroche">Être trouvé, être réservé.</p>
+        <p class="forfait-pour">Pour un salon ou un institut qui a besoin d’un site clair, rapidement.</p>
+        <ul class="forfait-liste"><li>Site vitrine d’une page, pensé pour le téléphone</li><li>Prestations, tarifs et équipe</li><li>Bouton de réservation relié à votre outil</li><li>Fiche Google mise à jour</li><li>Textes rédigés en français</li><li>Mise en ligne et nom de domaine</li></ul>
+        <dl class="forfait-infos">
+          <div><dt>Délai indicatif</dt><dd>Environ 3 semaines</dd></div>
+          <div><dt>Tarif</dt><dd>Sur devis</dd></div>
+        </dl>
+        <a class="voir" href="mailto:bonjour@hiwrld.fr?subject=Offre%20Essentiel">Demander un devis Essentiel</a>
+      </div>
+    </article>
+
+    <article class="forfait">
+      <div class="forfait-scene scene" data-scene="bobine">
+        <span class="concept">Notre recommandation</span>
+        <h3 class="forfait-nom">Signature</h3>
+      </div>
+      <div class="forfait-corps">
+        <p class="forfait-accroche">Une marque reconnaissable, du logo au site.</p>
+        <p class="forfait-pour">Pour une adresse qui ouvre, ou qui veut changer d’image.</p>
+        <ul class="forfait-liste"><li>Tout l’Essentiel</li><li>Identité complète : logo, couleurs, typographies</li><li>Site de plusieurs pages, version anglaise en option</li><li>Direction d’un shooting photo d’une demi-journée</li><li>Modèles pour vos publications Instagram</li><li>Guide d’utilisation pour votre équipe</li></ul>
+        <dl class="forfait-infos">
+          <div><dt>Délai indicatif</dt><dd>Environ 6 semaines</dd></div>
+          <div><dt>Tarif</dt><dd>Sur devis</dd></div>
+        </dl>
+        <a class="voir" href="mailto:bonjour@hiwrld.fr?subject=Offre%20Signature">Demander un devis Signature</a>
+      </div>
+    </article>
+
+    <article class="forfait">
+      <div class="forfait-scene scene" data-scene="brume">
+        
+        <h3 class="forfait-nom">Lancement</h3>
+      </div>
+      <div class="forfait-corps">
+        <p class="forfait-accroche">Une ouverture ou un lancement qui se remarque.</p>
+        <p class="forfait-pour">Pour une ouverture, une nouvelle marque ou un lancement en France.</p>
+        <ul class="forfait-liste"><li>Tout le Signature</li><li>Concept de campagne et calendrier</li><li>Affiches et imprimés</li><li>12 publications pour les réseaux sociaux</li><li>Newsletter et e-mails d’accueil</li><li>Vidéo courte de lancement</li></ul>
+        <dl class="forfait-infos">
+          <div><dt>Délai indicatif</dt><dd>8 à 10 semaines</dd></div>
+          <div><dt>Tarif</dt><dd>Sur devis</dd></div>
+        </dl>
+        <a class="voir" href="mailto:bonjour@hiwrld.fr?subject=Offre%20Lancement">Demander un devis Lancement</a>
+      </div>
+    </article>
     </div>
 
-    <a class="carte" href="projets/atelier-nacre.html">
-      <h3 class="carte-nom">Atelier Nacre</h3>
-      <div class="carte-scene scene" data-scene="nacre"><span class="concept">Projet concept</span></div>
-      <div class="carte-infos">
-        <p class="carte-ligne"><strong>Salon de coiffure haut de gamme</strong><span>Presqu’île, Lyon 2e</span></p>
-        <p class="carte-resume">Un salon où la coupe se réserve comme un rendez-vous de couture.</p>
-        <div class="carte-pied">
-          <ul class="etiquettes"><li>Identité</li><li>Site</li><li>Campagne</li></ul>
-          <span class="voir">Ouvrir le projet</span>
-        </div>
-      </div>
-    </a>
+    <div class="inclus">
+      <h3>Dans chaque offre</h3>
+      <ul>
+        <li>Un premier rendez-vous, chez vous ou en visio</li>
+        <li>Pensé d’abord pour le téléphone</li>
+        <li>Un seul interlocuteur, du début à la fin</li>
+      </ul>
+    </div>
 
-    <a class="carte" href="projets/la-bobine.html">
-      <h3 class="carte-nom">La Bobine</h3>
-      <div class="carte-scene scene" data-scene="bobine"><span class="concept">Projet concept</span></div>
-      <div class="carte-infos">
-        <p class="carte-ligne"><strong>Hôtel boutique, 18 chambres</strong><span>Croix-Rousse, Lyon 4e</span></p>
-        <p class="carte-resume">Dormir dans un ancien atelier de canuts, et le réserver en direct.</p>
-        <div class="carte-pied">
-          <ul class="etiquettes"><li>Site</li><li>Réservation</li><li>Campagne</li></ul>
-          <span class="voir">Ouvrir le projet</span>
-        </div>
-      </div>
-    </a>
-
-    <a class="carte" href="projets/brume.html">
-      <h3 class="carte-nom">Brume</h3>
-      <div class="carte-scene scene" data-scene="brume"><span class="concept">Projet concept</span></div>
-      <div class="carte-infos">
-        <p class="carte-ligne"><strong>Marque de soin visage</strong><span>Lancement en France</span></p>
-        <p class="carte-resume">Trois produits, un rituel court, et une marque réécrite pour celles qui lisent les étiquettes.</p>
-        <div class="carte-pied">
-          <ul class="etiquettes"><li>Adaptation</li><li>E-shop</li><li>Lancement</li></ul>
-          <span class="voir">Ouvrir le projet</span>
-        </div>
-      </div>
-    </a>
+    <div class="carte">
+      <h3>À la carte</h3>
+      <ul><li><strong>Shooting photo et vidéo</strong><span>Vos lieux, vos gestes, vos produits, en une demi-journée ou une journée.</span></li><li><strong>Campagne saisonnière</strong><span>Une idée et ses formats pour Noël, la rentrée ou une nouvelle carte.</span></li><li><strong>Refonte de logo</strong><span>Moderniser une identité sans perdre ce qui la rend reconnaissable.</span></li><li><strong>Accompagnement mensuel</strong><span>Publications, mises à jour du site et newsletter, chaque mois.</span></li><li><strong>E-shop</strong><span>Une boutique en ligne pour vos produits et vos bons cadeaux.</span></li></ul>
+    </div>
   </section>
 
   <section class="section" id="savoir-faire" aria-labelledby="sf-titre">
@@ -145,13 +170,6 @@
     </ol>
   </section>
 
-  <section class="section" aria-labelledby="note-titre">
-    <div class="note">
-      <h2 id="note-titre">À propos de ces projets</h2>
-      <p>Atelier Nacre, La Bobine et Brume sont des projets concept, créés pour montrer notre manière de penser une marque et sa présence. Les trois marques sont fictives et les images présentées sont générées. Nous préférons rendre notre démarche visible (choix éditoriaux, direction artistique, cohérence des supports) plutôt que de suggérer des clients, des avis ou des résultats qui n’existent pas.</p>
-    </div>
-  </section>
-
   <section class="contact" id="contact" aria-labelledby="contact-titre">
     <div class="scene" data-scene="chrome" aria-hidden="true"></div>
     <div class="contact-corps">
@@ -169,11 +187,11 @@
   <div class="pied-colonnes">
     <p class="pied-signature">Hi! WRLD, studio créatif à Lyon.</p>
     <div>
-      <h2>Projets concept</h2>
+      <h2>Offres</h2>
       <ul>
-        <li><a href="projets/atelier-nacre.html">Atelier Nacre</a></li>
-        <li><a href="projets/la-bobine.html">La Bobine</a></li>
-        <li><a href="projets/brume.html">Brume</a></li>
+        <li><a href="#offres">Essentiel</a></li>
+        <li><a href="#offres">Signature</a></li>
+        <li><a href="#offres">Lancement</a></li>
       </ul>
     </div>
     <div>
@@ -193,7 +211,7 @@
   </div>
   <div class="pied-bas">
     <p>© 2026 Hi! WRLD</p>
-    <p>Les projets présentés sont des concepts.</p>
+    <p>Studio créatif, Lyon</p>
   </div>
 </footer>
 
